@@ -36,7 +36,7 @@ The following list represents the available ImageIO-Ext plugin as well as the ty
 		
 ## Additional Supported Modules
 Image I/O-Ext provides a set of additional plugins (which don't rely on GDAL):
-* TIFF (Improved version of the ImageIO TIFF library) / BSD License
+* [TIFF](https://github.com/geosolutions-it/imageio-ext/wiki/TIFF-plugin) (Improved version of the ImageIO TIFF library) / BSD License
 * Arc/Info ASCII Grid (Pure java read/write support) / LGPL License
 * JMagick (Built on the JMagick Library) / LGPL License
 * JPEG2000 (Read/Write support built on the Kakadu library) / LGPL License

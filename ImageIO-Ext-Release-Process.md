@@ -10,4 +10,6 @@ This wiki page is to describe the release process for ImageIO-Ext
 8. cd release -> mvn clean install -Preleasebuild so that release/target/dependencies  contains all JARs to be shipped
 10. mvn -Prelease javadoc:javadoc assembly:attached -Dmaven.test.skip=true This one creates the javadocs as a zip inside target/release
 
+Notice that you will need to set up proper accounts for the various repos on which you want to upload artifacts.
+
 

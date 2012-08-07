@@ -1,4 +1,5 @@
 This wiki page is to describe the release process for ImageIO-Ext
+
 1. select the release branch for the version you want to release, e.g. 1.1.x
 2. edit the file rename.xml located at the root dir of the source and change the target version to match the new release versions
 3. run ant -f rename.xml

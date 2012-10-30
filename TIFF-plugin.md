@@ -6,3 +6,5 @@ During the development, we have also worked on improving the performance and sta
 Lately (Currently, on 1.2-SNAPSHOT/1.1-SNAPSHOT only), we did some investigation in order to reduce memory consumption and increase performance by supporting lazy loading of Tile's Offsets/ByteCounts tags.
 This can be achieved by setting this system property:
 `-Dit.geosolutions.imageio.tiff.lazy=true`
+
+That feature is available starting from version 1.1.4

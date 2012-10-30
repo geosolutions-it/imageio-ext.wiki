@@ -63,7 +63,7 @@ See [imageioext_bsd_license](http://java.net/downloads/imageio-ext/Licenses/bsd_
 
 ## Important Notice
 In case you want to enable ECW Decode support, it is **mandatory** you agree with the ECW Eula.
-oreover if you want to support ECW Decode in a Server application you need to BUY a license from ERDAS.</strong></font></p>
+Moreover if you want to support ECW Decode in a Server application you need to BUY a license from ERDAS.</strong></font></p>
 
 ## Maven2 Artifacts
 All the deployed imageio-ext maven artifacts are available [here](http://maven.geo-solutions.it/it/geosolutions/imageio-ext/)

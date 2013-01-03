@@ -33,6 +33,8 @@ The following list represents the available ImageIO-Ext plugin as well as the ty
 * MrSID (Read support) / LGPL License
 * NITF (Read support) / LGPL License
 * HDF4 (Read support) / LGPL License
+
+_Note that with the latest GDAL 1.9.2 native libraries, the JP2ECW format don't work properly. See the related [GDAL ticket](http://trac.osgeo.org/gdal/ticket/4201)_
 		
 ## Additional Supported Modules
 Image I/O-Ext provides a set of additional plugins (which don't rely on GDAL):

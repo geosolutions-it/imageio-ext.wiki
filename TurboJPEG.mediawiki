@@ -4,9 +4,9 @@ The LibJPEG Turbo project aims to provide an ImageWriter/ImageReader implementat
 See [http://libjpeg-turbo.virtualgl.org LibJpeg Turbo] for additional information on it. <br/>
 The GeoSolutions LibJPEG Turbo bindings currently leverage on TurboJpeg libs through JAVA bindings.<br/>
 
-*'''master''' branch is based on Java bindings created on top of TurboJpeg 1.1.1, through the [http://code.google.com/p/jnaerator/ JNAerator] and [http://code.google.com/p/bridj/ bridj] tools with [[turbojpegbindings/1.1|these steps]].
+*'''master''' branch is based on Java bindings created on top of TurboJpeg 1.1.1, through the [http://code.google.com/p/jnaerator/ JNAerator] and [http://code.google.com/p/bridj/ bridj] tools with [[TurboJPEG/Bindings/1.1|these steps]].
 
-*'''libjpeg-turbo-1.2''' and '''imageio-ext-1.0''' branches are instead based on Java bindings available from the TurboJpeg 1.2 series with [[turbojpegbindings/1.2.1|these steps]].
+*'''libjpeg-turbo-1.2''' and '''imageio-ext-1.0''' branches are instead based on Java bindings available from the TurboJpeg 1.2 series with [[TurboJPEG/Bindings/1.2.1|these steps]].
 
 === Installation ===
 Required .so libraries are available at: http://sourceforge.net/projects/libjpeg-turbo/files/ <br/>

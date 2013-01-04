@@ -1,4 +1,4 @@
-= Welcome to GeoSolutions LibJPEG Turbo Bindings =
+= LibJPEG Turbo Bindings =
 
 The LibJPEG Turbo project aims to provide an ImageWriter/ImageReader implementation on top of the LibJpeg Turbo which is both a C low-level library API which uses SIMD instructions to accelerate JPEG encoding as well as the name of the project which provides this library. That project also provides a higher-level set of API, known as TurboJPEG/OSS, which is built on top of the lower-level libjpeg-turbo, by exposing a simpler set of methods.
 See [http://libjpeg-turbo.virtualgl.org LibJpeg Turbo] for additional information on it. <br/>

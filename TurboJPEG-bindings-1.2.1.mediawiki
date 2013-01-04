@@ -1,0 +1,17 @@
+== Java Bindings ==
+===1.2.1===
+
+Libjpeg-turbo SVN:
+https://libjpeg-turbo.svn.sourceforge.net/svnroot/libjpeg-turbo
+
+Libjpeg-turbo downloads:
+http://sourceforge.net/projects/libjpeg-turbo/files/1.2.1/
+
+<pre>
+sudo apt-get install nasm
+sudo apt-get install autoconf
+autoreconf -fiv
+sh configure --with-java
+export JNI_CFLAGS=”-I/usr/lib/jvm/java-6-sun-1.6.0.26/include -I/usr/lib/jvm/java-6-sun-1.6.0.26/include/linux”
+make
+</pre>

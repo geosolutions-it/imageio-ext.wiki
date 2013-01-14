@@ -1,12 +1,14 @@
-= NITRO NITF Plugin =
+= ImageIO-EXT NITF Plugin =
+== NITRO == 
 Quoting from [http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage the NITRO page]:<br>
 
 ''NITRO is a full-fledged, extensible library solution for reading and writing National Imagery Transmission Format (NITF) files, a U.S. Department of Defense standard format. It is written in cross-platform C, with bindings available for other languages''
 
-The NITRO NITF plugin aims to provide an ImageWriter implementation on top of the NITRO NITF library.
+The ImageIO-EXT NITF plugin aims to provide an ImageWriter implementation on top of the NITRO NITF library through java bindings.
 It also provide support for internally JP2K compressed imagery through the usage of the ImageIO-Ext Kakadu plugin.
 
-Before you start doing any test with this plugin, you should get some knowledge about the NITF format which is a complex format.<br>
+Before you start doing any test with this plugin, you should acquire some knowledge about the NITF format in order to understand how it is structured, how you can put images, textes on it, how you can add additional information through Tagged Record Extensions and so on.<br>
+
 === References ===
 * '''Baseline'''
 ** [http://www.gwg.nga.mil/ntb/baseline/docs/2500c/2500C.pdf NITF 2.1 Specification]<br>
@@ -16,7 +18,7 @@ Before you start doing any test with this plugin, you should get some knowledge 
 ** [http://www.nato.int/structur/ac/224/standard/4545/4545_documents/J2KLRA%20TRE.pdf J2KLRA Tagged Record Extension]
 ** [http://www.gwg.nga.mil/ntb/baseline/docs/bpj2k01/ISOJ2K_profile.pdf BIIF Profile for JPEG 2000]
 
-== Installation ==
+== NITRO Installation ==
 Required .so/dll libraries may be created using proper instructions provided by NITRO at this 
 [http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroFaq#faq-waf FAQ] page.
 <br>

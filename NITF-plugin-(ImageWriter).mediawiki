@@ -25,5 +25,26 @@ Required .so/dll libraries may be created using proper instructions provided by 
 Once created, make sure they are referred by the '''PATH/LD_LIBRARY_PATH''' environment variable depending on which OS are you using.
 Finally, make also sure to define a '''NITF_PLUGIN_PATH''' environment variable referring to the nitf\shared plugins folder (a wide list of native libs: ACCHZB, ACCPOB, ACCVTB, ...)
 
-== NITFImageWriter ==
+=== NITFImageWriter ===
 Let us put together some information about how the NITFImageWriter works.
+Supported output types are instances of File and FileImageOutputStreamExt.
+All the required objects to be encoded as NITF (as well as the images) should be put inside a properly set NITFProperties instance to be specified as ImageWriteParam.
+
+== NITFProperties ==
+This class holds each property to be encoded such as:
+* Header (through a HeaderWrapper instance)
+* List of text segments (through a List of TextWrapper instances)
+* List of image segments (through a List of ImageWrapper instances)
+
+=== HeaderWrapper ===
+Stores main information which can be specified inside the header like, as an instance,
+ID, Title, DateTime, Encryption type, Security ClassificationSystem, Security Classification, Originator Name, Originator Phone, Origin Station ID, Background Color, Title, ... Finally, it allows to specify a Map of TREs (Tagged Record Extensions).
+
+=== TextWrapper ===
+NITF may contain text segments which allows to store basic textual content, such as licenses, description, documentation, ... A TextWrapper instance allows to specify the underlying format of the text, the attachment Level, and the content itself (expressed as a byte[]), with the add of, as usual, basic information like ID, Title, DateTime, ...
+
+=== ImageWrapper ===
+This is where the image to be write should be put.
+The NITF specification allows to provide a wide set of auxiliary information for that image, like SubCategory, Representation, Band, Category, CoordinateSystem, Magnification, GeoLocation, Source, Comments, Compression... This information may be specified through the ImageWrapper instance. Finally the wrapper allows to specify a Map of TREs (Tagged Record Extensions)
+
+Once all the wrappers have been properly configured, you can set all of them inside a NITFProperties instance and then specify it inside a NITFImageWriteParam

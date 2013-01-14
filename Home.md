@@ -10,6 +10,10 @@ The **ImageIO-Ext** is an Open Source project that provides extensions, fixes an
 Mailing Lists are currently still hosted on the old java.net infrastructure [here](http://java.net/projects/imageio-ext/lists).
 
 # Documentation
+**TODO**
+
+# Releases
+**TODO**
 
 # License
 **ImageIO-Ext** is released partly under LGPL 2.1 license partly under the BSD license. Refer to the code tree for more information.

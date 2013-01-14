@@ -1,0 +1,27 @@
+= NITRO NITF Plugin =
+Quoting from [http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage the NITRO page]:<br>
+
+''NITRO is a full-fledged, extensible library solution for reading and writing National Imagery Transmission Format (NITF) files, a U.S. Department of Defense standard format. It is written in cross-platform C, with bindings available for other languages''
+
+The NITRO NITF plugin aims to provide an ImageWriter implementation on top of the NITRO NITF library.
+It also provide support for internally JP2K compressed imagery through the usage of the ImageIO-Ext Kakadu plugin.
+
+Before you start doing any test with this plugin, you should get some knowledge about the NITF format which is a complex format.<br>
+=== References ===
+* '''Baseline'''
+** [http://www.gwg.nga.mil/ntb/baseline/docs/2500c/2500C.pdf NITF 2.1 Specification]<br>
+** [http://www.gwg.nga.mil/ntb/baseline/docs/stdi0002/stdi0002_v21/16Nov2000.pdf NITF 2.1 Controlled Extensions]
+
+* '''JPEG2000 compression on NITF'''
+** [http://www.nato.int/structur/ac/224/standard/4545/4545_documents/J2KLRA%20TRE.pdf J2KLRA Tagged Record Extension]
+** [http://www.gwg.nga.mil/ntb/baseline/docs/bpj2k01/ISOJ2K_profile.pdf BIIF Profile for JPEG 2000]
+
+== Installation ==
+Required .so/dll libraries may be created using proper instructions provided by NITRO at this 
+[http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroFaq#faq-waf FAQ] page.
+<br>
+Once created, make sure they are referred by the '''PATH/LD_LIBRARY_PATH''' environment variable depending on which OS are you using.
+Finally, make also sure to define a '''NITF_PLUGIN_PATH''' environment variable referring to the nitf\shared plugins folder (a wide list of native libs: ACCHZB, ACCPOB, ACCVTB, ...)
+
+== NITFImageWriter ==
+Let us put together some information about how the NITFImageWriter works.

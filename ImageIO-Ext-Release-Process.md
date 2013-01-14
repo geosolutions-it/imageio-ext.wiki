@@ -16,6 +16,6 @@ and finally push the tag.
 10. Deploy on GeoSolutions Maven repository `mvn deploy -Pdeploygeosolutions,releasebuild`
 11. Deploy on OSGEO Maven repository `mvn deploy -Pdeployosgeo,releasebuild`
 12. Put together the JARs to be shipped. `cd release` -> `mvn clean install -Prelease` so that `release/target/dependencies`  contains all JARs to be shipped
-13. Create the javadocs as a zip inside target/release with `mvn -Preleasebuild javadoc:javadoc assembly:attached -Dmaven.test.skip=true`
+13. Create the javadocs as a zip inside target/release with `mvn -Preleasebuild javadoc:javadoc assembly:single -DskipTests`
 
 Notice that you will need to set up proper accounts for the various repos on which you want to upload artifacts.

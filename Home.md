@@ -1,6 +1,7 @@
 ![ImageIO-Ext](http://2.bp.blogspot.com/-PSUhxcqe02o/TUGnIbDpcgI/AAAAAAAAAOY/MfI-mEpvQHA/s1600/imageio_jpg_580x320_crop_q85.jpg)
 
 The **ImageIO-Ext** is an Open Source project that provides extensions, fixes and improvements for the standard Oracle Java Image I/O project such as:
+
 1. support the GDAL I/O library
 2. support for readeing/writing JPEG2000 files with Kakadu
 3. improved support for reading/writing tiff files 

@@ -1,6 +1,6 @@
 = ImageIO-EXT NITF Plugin =
 == NITRO == 
-Quoting from [http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage the NITRO page]:<br>
+Quoting from the [http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage NITRO] page:<br>
 
 ''NITRO is a full-fledged, extensible library solution for reading and writing National Imagery Transmission Format (NITF) files, a U.S. Department of Defense standard format. It is written in cross-platform C, with bindings available for other languages''
 

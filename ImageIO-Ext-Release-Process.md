@@ -1,8 +1,19 @@
 This wiki page is to describe the release process for ImageIO-Ext
 
+### Required additional libraries
+Make sure you have the jsch jar required to run the SCP ant task.<BR>
+You can download it [here](http://sourceforge.net/projects/jsch/files/jsch.jar/0.1.49/jsch-0.1.49.jar/download)<BR>
+Once downloaded, make sure to copy it within the **lib** folder of your ANT installation.
+
+### Preliminary steps
+Make sure to prepare proper subfolders and credentials needed by the following steps.
+More information are available [here](https://docs.google.com/document/d/1f6ou4QrzVYgJINt6d2joKq3uD1t6FyWTpMYjDDQUqWI/edit)
+
+### Release steps
 1. Select the release branch for the version you want to release, e.g. 1.1.x and prepare a tag as follows
-2. Edit the file rename.xml located at the root dir of the source and change the target version to match the new release versions
-3. Run `ant -f rename.xml` which will rename the artifacts' version all together.
+2. Edit the file rename.xml located at the root dir of the source and change the target version to match the new release versions<BR>
+make sure to properly customize the **fromVersion** and **toVersion** properties
+3. Run `ant -f rename.xml` which will rename the artifact's version all together as well as the name of the folders which will contains the packages to be released.
 4. Commit and push the change made for the release. 
 5. Then create a tag for this commit:
 `git tag A.B.C -a -m "Tagging A.B.C release"`
@@ -16,6 +27,8 @@ and finally push the tag.
 10. Deploy on GeoSolutions Maven repository `mvn deploy -Pdeploygeosolutions,releasebuild`
 11. Deploy on OSGEO Maven repository `mvn deploy -Pdeployosgeo,releasebuild`
 12. Put together the JARs to be shipped. `cd release` -> `mvn clean install -Prelease` so that `release/target/dependencies`  contains all JARs to be shipped
-13. Create the javadocs as a zip inside target/release with `mvn -Preleasebuild javadoc:aggregate assembly:attached -DskipTests`
-
+13. Go back to the main folder and create the javadocs as a zip inside target/release with `mvn -Preleasebuild javadoc:aggregate assembly:attached -DskipTests`
+14. Carefully check the release.xml descriptor contains the proper property values to remotely deploy all the required packages. Check the **host**, **remoteReleasePath**, **user** and **password** properties are properly set as suggested [here](https://docs.google.com/document/d/1f6ou4QrzVYgJINt6d2joKq3uD1t6FyWTpMYjDDQUqWI/edit)
+15. Start the remote deployment with `ant -f release.xml` which will cleanup, copy, and deploy all the required zip files. (Notice that the final SCP ant task may require some minutes since it needs to upload almost 20MB) 
+ 
 Notice that you will need to set up proper accounts for the various repos on which you want to upload artifacts.

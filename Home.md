@@ -21,4 +21,4 @@ Current stable release is
 # Working with Maven
 
 # License
-**ImageIO-Ext** is released partly under LGPL 2.1 license partly under the BSD license. Refer to the code tree for more information.
+**ImageIO-Ext** is released partly under [LGPL](https://github.com/geosolutions-it/imageio-ext/blob/master/LICENSE.txt) 2.1 license partly under the [BSD](https://github.com/geosolutions-it/imageio-ext/blob/master/plugin/tiff/LICENSE.txt) license. Refer to the code tree for more information.

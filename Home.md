@@ -6,7 +6,8 @@ The **ImageIO-Ext** is an Open Source project that provides extensions, fixes an
 2. Support for readeing/writing JPEG2000 files with Kakadu
 3. Improved support for reading/writing tiff files 
 4. A Reader/Writer for JPEG images based on the [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/) open source high performance library
-5. **TODO** NITF
+5. A NITF plugin based on [NITRO](http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage). <BR> 
+More info [Here](NITF-plugin)
 
 # Mailing Lists
 Mailing Lists are currently still hosted on the old java.net infrastructure [here](http://java.net/projects/imageio-ext/lists).

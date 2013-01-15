@@ -16,7 +16,7 @@ Mailing Lists are currently still hosted on the old java.net infrastructure [her
 **TODO**
 
 # Releases
-Current stable release is
+Current stable release is 1.1.6. Artifacts can be found [here](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.1.X/1.1.6/)
 
 # Working with Maven
 

@@ -35,5 +35,6 @@ and finally push the tag.
 Notice that you will need to set up proper accounts for the various repos on which you want to upload artifacts.
 
 # Snapshot Release
-
+**TODO**
 # Milestone Release
+**TODO**

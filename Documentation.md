@@ -1,5 +1,5 @@
 # Documentation
-* [Release Creation Process](ImageIO-Ext-Milestone-Creation-Process)
+* [Release Creation Process](wiki/Release)
 * [NITF plugin](NITF-plugin)
 * [TIFF plugin](TIFF-plugin)
 * [TurboJPEG plugin](TurboJPEG-plugin)

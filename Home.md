@@ -17,6 +17,7 @@ Mailing Lists are currently still hosted on the old java.net infrastructure [her
 * [Snapshot Deployment](ImageIO-Ext-Snapshot-Deployment)
 * [NITF plugin](NITF-plugin)
 * [TIFF plugin](TIFF-plugin)
+* [TurboJPEG plugin](TurboJPEG-plugin)
 
 # Releases
 ## Current Stable

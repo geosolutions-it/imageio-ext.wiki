@@ -1,15 +1,16 @@
-This wiki page is to describe the release process for ImageIO-Ext
+This wiki page is to describe the various release processese for the ImageIO-Ext Project.
 
-### Required additional libraries
+# Stable Release
+## Required additional libraries
 Make sure you have the jsch jar required to run the SCP ant task.<BR>
 You can download it [here](http://sourceforge.net/projects/jsch/files/jsch.jar/0.1.49/jsch-0.1.49.jar/download)<BR>
 Once downloaded, make sure to copy it within the **lib** folder of your ANT installation.
 
-### Preliminary steps
+## Preliminary steps
 Make sure to prepare proper subfolders needed by the next release steps.
 More information are available [here](https://docs.google.com/document/d/1f6ou4QrzVYgJINt6d2joKq3uD1t6FyWTpMYjDDQUqWI/edit)
 
-### Release steps
+## Release steps
 1. Select the release branch for the version you want to release, e.g. 1.1.x and prepare a tag as follows
 2. Edit the file rename.xml located at the root dir of the source and change the target version to match the new release versions<BR>
 make sure to properly customize the **fromVersion** and **toVersion** properties
@@ -33,6 +34,6 @@ and finally push the tag.
  
 Notice that you will need to set up proper accounts for the various repos on which you want to upload artifacts.
 
-# Snapshot Deployment
+# Snapshot Release
 
-# Milestone Creation Process
+# Milestone Release

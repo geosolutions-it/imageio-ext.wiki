@@ -12,7 +12,7 @@ The **ImageIO-Ext** is an Open Source project that provides extensions, fixes an
 Mailing Lists are currently still hosted on the old java.net infrastructure [here](http://java.net/projects/imageio-ext/lists).
 
 # Documentation
-**TODO**
+* [Milestone Creation Process](ImageIO-Ext-Milestone-Creation-Process)
 
 # Releases
 ## Current Stable

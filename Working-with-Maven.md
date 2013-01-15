@@ -4,7 +4,9 @@ ImageIO-Ext Maven artifacts are available [here](http://maven.geo-solutions.it/i
 You can get the ImageIO-Ext jars downloaded automagically by including them as dependencies in your pom.xml file. The precondition for this to work is to include our Maven repositories into the repositories for you project as follows:
 
 `<repositories>`
+
   `<repository>`
+
     `<snapshots>`
       `<enabled>true</enabled>`
     `</snapshots>`

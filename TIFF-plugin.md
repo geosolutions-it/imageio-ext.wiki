@@ -8,3 +8,6 @@ This can be achieved by setting this system property:
 `-Dit.geosolutions.imageio.tiff.lazy=true`
 
 That feature is available starting from version 1.1.4
+
+Starting from 1.1.6 there is also support for TurboJPEG decoding. 
+In case the TurboJPEG native libs are available and the TurboJPEG jar is in the classpath, the TurboJPEG ImageReader may be used by the TIFFJpegDecompressor to decode inner tiles which have been internally JPEG compressed.

@@ -12,9 +12,9 @@ The **ImageIO-Ext** is an Open Source project that provides extensions, fixes an
 Mailing Lists are currently still hosted on the old java.net infrastructure [here](http://java.net/projects/imageio-ext/lists).
 
 # Working with ImageIO-Ext
-* Documentation
-* Releases
-* Working with Maven
+* [Documentation](Documentation)
+* [Releases](Releases)
+* [Working with Maven](Working-with-Maven)
 
 # Important Notice
 In case you want to enable ECW Decode support, it is mandatory you agree with the ECW Eula. Moreover if you want to support ECW Decode in a Server application you need to BUY a license from ERDAS.

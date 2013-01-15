@@ -5,3 +5,4 @@
 * [NITF plugin](NITF-plugin)
 * [TIFF plugin](TIFF-plugin)
 * [TurboJPEG plugin](TurboJPEG-plugin)
+* [GDAL-framework-and-plugins](GDAL framework and-plugins)

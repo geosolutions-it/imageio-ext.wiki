@@ -11,28 +11,8 @@ The **ImageIO-Ext** is an Open Source project that provides extensions, fixes an
 # Mailing Lists
 Mailing Lists are currently still hosted on the old java.net infrastructure [here](http://java.net/projects/imageio-ext/lists).
 
-# Documentation
-* [Milestone Creation Process](ImageIO-Ext-Milestone-Creation-Process)
-* [Release Process](https://github.com/geosolutions-it/imageio-ext/wiki/ImageIO-Ext-Release-Process)
-* [Snapshot Deployment](ImageIO-Ext-Snapshot-Deployment)
-* [NITF plugin](NITF-plugin)
-* [TIFF plugin](TIFF-plugin)
-* [TurboJPEG plugin](TurboJPEG-plugin)
+# Work with ImageIO-Ext
 
-# Releases
-## Current Stable
-Current stable release is **1.1.6**. Artifacts can be found [here](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.1.X/1.1.6/), specifically:
-
-1.  [Jars](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.1.X/1.1.6/imageio-ext-1.1.6-jars.zip)
-2.  [JavaDocs](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.1.X/1.1.6/imageio-ext-1.1.6-javadocs.zip)
-3.  [Sources](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.1.X/1.1.6/imageio-ext-1.1.6-sources.zip)
-4.  [NetCDF Libs](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.1.X/1.1.6/imageio-ext-1.1.6-netcdf.zip)
-
-## Older releases
-Older releases are hosted on the Java.net infrastructure. Please check the old website [here](http://java.net/projects/imageio-ext/downloads/directory/Releases).
-
-# Working with Maven
-All the deployed imageio-ext maven artifacts are available [here](http://maven.geo-solutions.it/it/geosolutions/imageio-ext/).
 
 # Important Notice
 In case you want to enable ECW Decode support, it is mandatory you agree with the ECW Eula. Moreover if you want to support ECW Decode in a Server application you need to BUY a license from ERDAS.

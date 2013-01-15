@@ -6,7 +6,7 @@ You can download it [here](http://sourceforge.net/projects/jsch/files/jsch.jar/0
 Once downloaded, make sure to copy it within the **lib** folder of your ANT installation.
 
 ### Preliminary steps
-Make sure to prepare proper subfolders and credentials needed by the following steps.
+Make sure to prepare proper subfolders needed by the next release steps.
 More information are available [here](https://docs.google.com/document/d/1f6ou4QrzVYgJINt6d2joKq3uD1t6FyWTpMYjDDQUqWI/edit)
 
 ### Release steps

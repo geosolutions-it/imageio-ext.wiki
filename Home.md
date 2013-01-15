@@ -32,6 +32,10 @@ Current stable release is **1.1.6**. Artifacts can be found [here](http://demo.g
 Older releases are hosted on the Java.net infrastructure. Please check the old website [here](http://java.net/projects/imageio-ext/downloads/directory/Releases).
 
 # Working with Maven
+All the deployed imageio-ext maven artifacts are available [here](http://maven.geo-solutions.it/it/geosolutions/imageio-ext/).
+
+# Important Notice
+In case you want to enable ECW Decode support, it is mandatory you agree with the ECW Eula. Moreover if you want to support ECW Decode in a Server application you need to BUY a license from ERDAS.
 
 # License
-**ImageIO-Ext** is released partly under [LGPL](https://github.com/geosolutions-it/imageio-ext/blob/master/LICENSE.txt) 2.1 license partly under the [BSD](https://github.com/geosolutions-it/imageio-ext/blob/master/plugin/tiff/LICENSE.txt) license. Refer to the code tree for more information.
+**ImageIO-Ext** is released partly under [LGPL](https://github.com/geosolutions-it/imageio-ext/blob/master/LICENSE.txt) license partly under the [BSD](https://github.com/geosolutions-it/imageio-ext/blob/master/plugin/tiff/LICENSE.txt) license (namely, derivative work from imageio source code). Refer to the code tree for more information.

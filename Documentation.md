@@ -1,3 +1,3 @@
 # Documentation
-* [Release Process](Release-Process)
+* [Release Procedures](Release-Procedures)
 * [Available Components](Available-Components)

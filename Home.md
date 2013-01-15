@@ -8,12 +8,14 @@ The **ImageIO-Ext** is an Open Source project that provides extensions, fixes an
 4. A Reader/Writer for JPEG images based on the [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/) open source high performance library
 5. A NITF plugin based on [NITRO](http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage). More info can be found [here](NITF-plugin)
 
-The ImageIO library provides support for encoding/decoding raster formats in Java.
+The ImageIO library provides support for encoding/decoding raster formats in Java. See the documentation below for more information.
 
 # Mailing Lists
-Mailing Lists are currently still hosted on the old java.net infrastructure [here](http://java.net/projects/imageio-ext/lists).
+Mailing Lists are currently hosted on the old java.net infrastructure [here](http://java.net/projects/imageio-ext/lists).
 
 # Working with ImageIO-Ext
+Here below you can find links with useful information for working with ImageIO-Ext.
+
 * [Documentation](https://github.com/geosolutions-it/imageio-ext/wiki/Documentation)
 * [Releases](https://github.com/geosolutions-it/imageio-ext/wiki/Releases)
 * [Working with Maven](Working-with-Maven)

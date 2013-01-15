@@ -24,7 +24,7 @@ Current stable release is **1.1.6**. Artifacts can be found [here](http://demo.g
 4.  [NetCDF Libs](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.1.X/1.1.6/imageio-ext-1.1.6-netcdf.zip)
 
 ## Older releases
-Older releases are hosted on the Java.net infrastructure. Please check the old website [http://java.net/projects/imageio-ext/downloads/directory/Releases](here).
+Older releases are hosted on the Java.net infrastructure. Please check the old website [here](http://java.net/projects/imageio-ext/downloads/directory/Releases).
 
 # Working with Maven
 

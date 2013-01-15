@@ -1,5 +1,5 @@
 # Documentation
-* [Release Creation Process](Release-process)
+* [Release Process](Release-Process)
 * [NITF plugin](NITF-plugin)
 * [TIFF plugin](TIFF-plugin)
 * [TurboJPEG plugin](TurboJPEG-plugin)

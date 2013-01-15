@@ -13,7 +13,7 @@ Mailing Lists are currently still hosted on the old java.net infrastructure [her
 
 # Working with ImageIO-Ext
 * [Documentation](https://github.com/geosolutions-it/imageio-ext/wiki/Documentation)
-* [Releases](Releases)
+* [Releases](https://github.com/geosolutions-it/imageio-ext/wiki/Releases)
 * [Working with Maven](Working-with-Maven)
 
 # Important Notice

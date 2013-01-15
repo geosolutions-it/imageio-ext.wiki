@@ -4,7 +4,7 @@ Quoting from the [http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage NIT
 
 ''NITRO is a full-fledged, extensible library solution for reading and writing National Imagery Transmission Format (NITF) files, a U.S. Department of Defense standard format. It is written in cross-platform C, with bindings available for other languages''
 
-The ImageIO-EXT NITF plugin aims to provide an ImageWriter implementation on top of the NITRO NITF library through java bindings.
+The ImageIO-EXT NITF plugin aims to provide an ImageWriter implementation on top of the NITRO NITF library through java bindings, as well as a basic reader.
 It also provide support for internally JP2K compressed imagery through the usage of the ImageIO-Ext Kakadu plugin.
 
 Before you start doing any test with this plugin, you should acquire some knowledge about the NITF format in order to understand how it is structured, how you can put images, textes on it, how you can add additional information through Tagged Record Extensions and so on.<br>

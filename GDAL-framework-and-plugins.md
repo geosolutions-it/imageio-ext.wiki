@@ -26,3 +26,8 @@ The following list represents the available ImageIO-Ext plugin as well as the ty
 * HDF4 (Read support) / LGPL License
 
 _Note that with the latest GDAL 1.9.2 native libraries, the JP2ECW format doesn't work properly. See the related [GDAL ticket](http://trac.osgeo.org/gdal/ticket/4201)_
+
+## TODO
+* Installation for binaries 
+* Plugins on windows
+* GDAL DATA

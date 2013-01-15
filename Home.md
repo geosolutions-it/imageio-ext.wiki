@@ -16,7 +16,9 @@ Mailing Lists are currently still hosted on the old java.net infrastructure [her
 **TODO**
 
 # Releases
-**TODO**
+Current stable release is
+
+# Working with Maven
 
 # License
 **ImageIO-Ext** is released partly under LGPL 2.1 license partly under the BSD license. Refer to the code tree for more information.

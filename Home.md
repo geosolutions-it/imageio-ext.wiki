@@ -12,6 +12,9 @@ The ImageIO library provides support for encoding/decoding raster formats in Jav
 
 See the documentation below for more information on the ImageIO-Ext project.
 
+# Current Stable Release
+Current stable release is **1.1.6**. Check [this page](https://github.com/geosolutions-it/imageio-ext/wiki/Releases) for additional information on how to download artifacts and binaries.
+
 # Mailing Lists
 Mailing Lists are currently hosted on the old java.net infrastructure [here](http://java.net/projects/imageio-ext/lists).
 

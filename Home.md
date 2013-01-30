@@ -1,4 +1,5 @@
 # The ImageIO-Ext Project
+![GeoSolutions Rocks!](http://www.geo-solutions.it/products/image-io-ext.png)
 
 The **ImageIO-Ext** is an Open Source project that provides extensions, fixes and improvements for the standard Oracle Java Image I/O project such as:
 

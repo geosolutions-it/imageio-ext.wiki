@@ -1,6 +1,6 @@
 # Releases
 ## Current Stable
-Current stable release is **1.1.6**. Artifacts can be found [here](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.1.X/1.1.6/), specifically:
+Current stable release is **[1.1.6](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.1.X/1.1.6/)**. Artifacts can be found [here](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.1.X/1.1.6/), specifically:
 
 1.  [Jars](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.1.X/1.1.6/imageio-ext-1.1.6-jars.zip)
 2.  [JavaDocs](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.1.X/1.1.6/imageio-ext-1.1.6-javadocs.zip)

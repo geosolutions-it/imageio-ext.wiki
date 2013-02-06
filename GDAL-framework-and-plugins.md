@@ -29,9 +29,12 @@ The following list represents the available ImageIO-Ext plugin as well as the ty
 
 ## Installation
 
-### GDAL_DATA creation
+### GDAL_DATA directory
+
+### Meaning
 **GDAL_DATA** is an environment variable used to specify location of supporting files used by GDAL library as well as GDAL and OGR utilities. For instance, in order for OGR and GDAL to properly evaluate EPSG codes you need to have the EPSG support files (so called dictionaries, mostly in CSV format), like gcs.csv and pcs.csv, found in the directory pointed by GDAL_DATA variable.  more
 
+### How to set it
 As you might imagine a proper installation of the the **GDAL_DATA** files is crucial. To perform such installation download the GDAL CRS Definitions zip archive from the corresponding version of the GDAL native libs in the downloads site and extract them to a folder on your disk; then make sure to set a GDAL_DATA environment variable to the folder where you have extracted the files.
 
 ### Native libraries installation

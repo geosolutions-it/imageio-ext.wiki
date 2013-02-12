@@ -37,6 +37,8 @@ The following list represents the available ImageIO-Ext plugin as well as the ty
 ### How to set it
 As you might imagine a proper installation of the the **GDAL_DATA** files is crucial. To perform such installation download the GDAL CRS Definitions zip archive from the corresponding version of the GDAL native libs in the downloads site and extract them to a folder on your disk; then make sure to set a GDAL_DATA environment variable to the folder where you have extracted the files.
 
+For additional information please, check [this link](http://trac.osgeo.org/gdal/wiki/FAQInstallationAndBuilding#HowtosetGDAL_DATAvariable).
+
 ### Native libraries installation
 
 ### Plugins installation on Windows

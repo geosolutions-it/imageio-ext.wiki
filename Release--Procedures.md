@@ -15,7 +15,7 @@ More information are available [here](https://docs.google.com/document/d/1f6ou4Q
 2. Edit the file rename.xml located at the root dir of the source and change the target version to match the new release versions<BR>
 make sure to properly customize the **fromVersion** and **toVersion** properties
 3. Run `ant -f rename.xml` which will rename the artifact's version all together as well as the name of the folders which will contains the packages to be released.
-4. Commit and push the change made for the release. 
+4. Add, commit and push the change made for the release. 
 5. Then create a tag for this commit:
 `git tag A.B.C -a -m "Tagging A.B.C release"`
 as an instance: 

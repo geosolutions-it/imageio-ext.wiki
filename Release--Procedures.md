@@ -23,7 +23,7 @@ as an instance:
 and finally push the tag.
 `git push --tags`
 7. edit again the rename.xml to go back to the SNAPSHOT version, run the ant task and commit the changes as done in steps 3, 4.
-8. At this stage, I would download the tag and work inside it.
+8. At this stage, I would download the tag (https://github.com/geosolutions-it/imageio-ext/tags) and work inside it.
 9. Do a full build with `mvn clean install -Preleasebuild`
 10. Deploy on GeoSolutions Maven repository `mvn deploy -Pdeploygeosolutions,releasebuild`
 11. Deploy on OSGEO Maven repository `mvn deploy -Pdeployosgeo,releasebuild`

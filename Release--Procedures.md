@@ -25,12 +25,13 @@ and finally push the tag.
 7. edit again the rename.xml to go back to the SNAPSHOT version, run the ant task and commit and pushes the changes as done in steps 3, 4.
 8. At this stage, I would download the tag (https://github.com/geosolutions-it/imageio-ext/tags) and work inside it.
 9. Do a full build with `mvn clean install -Preleasebuild`
-10. Deploy on GeoSolutions Maven repository `mvn deploy -Pdeploygeosolutions,releasebuild`
-11. Deploy on OSGEO Maven repository `mvn deploy -Pdeployosgeo,releasebuild`
-12. Put together the JARs to be shipped. `cd release` -> `mvn clean install -Prelease` so that `release/target/dependencies`  contains all JARs to be shipped
-13. Go back to the main folder and create the javadocs as a zip inside target/release with `mvn -Preleasebuild javadoc:aggregate assembly:attached -DskipTests`
-14. Carefully check the release.xml descriptor contains the proper property values to remotely deploy all the required packages. Check the **host**, **remoteReleasePath**, **user** and **password** properties are properly set as suggested [here, page 2](https://docs.google.com/document/d/1f6ou4QrzVYgJINt6d2joKq3uD1t6FyWTpMYjDDQUqWI/edit)
-15. Start the remote deployment with `ant -f release.xml` which will cleanup, copy, and deploy all the required zip files. (Notice that the final SCP ant task may require some minutes since it needs to upload almost 20MB) 
+10. Make sure you have proper maven settings.xml configured to deploy on the proper servers.
+11. Deploy on GeoSolutions Maven repository `mvn deploy -Pdeploygeosolutions,releasebuild`
+12. Deploy on OSGEO Maven repository `mvn deploy -Pdeployosgeo,releasebuild`
+13. Put together the JARs to be shipped. `cd release` -> `mvn clean install -Prelease` so that `release/target/dependencies`  contains all JARs to be shipped
+14. Go back to the main folder and create the javadocs as a zip inside target/release with `mvn -Preleasebuild javadoc:aggregate assembly:attached -DskipTests`
+15. Carefully check the release.xml descriptor contains the proper property values to remotely deploy all the required packages. Check the **host**, **remoteReleasePath**, **user** and **password** properties are properly set as suggested [here, page 2](https://docs.google.com/document/d/1f6ou4QrzVYgJINt6d2joKq3uD1t6FyWTpMYjDDQUqWI/edit)
+16. Start the remote deployment with `ant -f release.xml` which will cleanup, copy, and deploy all the required zip files. (Notice that the final SCP ant task may require some minutes since it needs to upload almost 20MB) 
  
 Notice that you will need to set up proper accounts for the various repos on which you want to upload artifacts.
 

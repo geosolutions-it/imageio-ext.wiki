@@ -32,8 +32,8 @@ and finally push the tag.
 14. Go back to the main folder and create the javadocs as a zip inside target/release with `mvn -Preleasebuild javadoc:aggregate assembly:attached -DskipTests`
 15. Carefully check the release.xml descriptor contains the proper property values to remotely deploy all the required packages. Check the **host**, **remoteReleasePath**, **user** and **password** properties are properly set as suggested [here, page 2](https://docs.google.com/document/d/1f6ou4QrzVYgJINt6d2joKq3uD1t6FyWTpMYjDDQUqWI/edit)
 16. Start the remote deployment with `ant -f release.xml` which will cleanup, copy, and deploy all the required zip files. (Notice that the final SCP ant task may require some minutes since it needs to upload almost 20MB) 
- 
 Notice that you will need to set up proper accounts for the various repos on which you want to upload artifacts.
+17. Update the release page with proper versions and links: https://github.com/geosolutions-it/imageio-ext/wiki/Releases
 
 # Snapshot Release
 **TODO**

@@ -1,6 +1,4 @@
 # The ImageIO-Ext Project
-![GeoSolutions Rocks!](http://3.bp.blogspot.com/_0_xIiXP5xuY/TUGnIbDpcgI/AAAAAAAAAOY/gKhkBdKZcfs/s1600/imageio_jpg_580x320_crop_q85.jpg)
-
 The **ImageIO-Ext** is an Open Source project that provides extensions, fixes and improvements for the standard Oracle Java Image I/O project such as:
 
 1. Support for the [GDAL](http://www.gdal.org/) I/O library
@@ -13,12 +11,6 @@ The **ImageIO-Ext** is an Open Source project that provides extensions, fixes an
 The ImageIO library provides support for encoding/decoding raster formats in Java. Some useful documentation on ImageIO can be found [here](http://docs.oracle.com/javase/1.4.2/docs/guide/imageio/spec/imageio_guideTOC.fm.html).
 
 See the documentation below for more information on the ImageIO-Ext project.
-
-# Releases and Downloads
-Current stable release is **[1.1.29](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.1.X/1.1.29/)**. Check [this page](https://github.com/geosolutions-it/imageio-ext/wiki/Releases) for additional information on how to download artifacts and binaries.
-
-# Mailing Lists
-Mailing Lists are currently hosted on the old java.net infrastructure [here](http://java.net/projects/imageio-ext/lists).
 
 # Working with ImageIO-Ext
 Here below you can find links with useful information for working with ImageIO-Ext.

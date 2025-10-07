@@ -1,6 +1,6 @@
 # Releases
 
-Releases are tagged in GitHub [https://github.com/geosolutions-it/imageio-ext/tags].
+Releases are [tagged in GitHub](https://github.com/geosolutions-it/imageio-ext/tags), and deployed to maven repository for distribution.
 
 ## Latest
 

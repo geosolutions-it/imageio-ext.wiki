@@ -1,6 +1,18 @@
 # Releases
-## Current Stable
-Current stable release is **[1.3.2](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.3.X/1.3.2/)**. Artifacts can be found [here](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.3.X/1.3.2/), specifically:
+
+Releases are tagged in GitHub [https://github.com/geosolutions-it/imageio-ext/tags].
+
+## Latest
+
+Current latest release is **2.0.0** using Eclipse transitioning from JAI to ImageN ImageRead operation.
+
+## Stable
+
+Current stable release is: [1.4.16](https://github.com/geosolutions-it/imageio-ext/releases/tag/1.4.16)
+
+## Maintenance
+
+Current maintenance release is **[1.3.2](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.3.X/1.3.2/)**. Artifacts can be found [here](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.3.X/1.3.2/), specifically:
 
 1.  [Jars](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.3.X/1.3.2/imageio-ext-1.3.2-jars.zip)
 2.  [JavaDocs](http://demo.geo-solutions.it/share/github/imageio-ext/releases/1.3.X/1.3.2/imageio-ext-1.3.2-javadocs.zip)

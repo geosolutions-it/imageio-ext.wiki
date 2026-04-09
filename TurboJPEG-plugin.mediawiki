@@ -6,11 +6,15 @@ The GeoSolutions LibJPEG Turbo bindings currently leverage on TurboJpeg libs thr
 
 *'''tj-1.1.x''' branch is based on Java bindings created on top of TurboJpeg 1.1.1, through the [http://code.google.com/p/jnaerator/ JNAerator] and [http://code.google.com/p/bridj/ bridj] tools with [[TurboJPEG/Bindings/1.1|these steps]].
 
-*'''master''' and stable imageio-ext ('''1.1.x''') branches are instead based on Java bindings available from the TurboJpeg 1.2 series with [[TurboJPEG/Bindings/1.2.1|these steps]].
+*'''previous''' imageio-ext ('''1.1.x''','''2.0.x''') branches are instead based on Java bindings available from the TurboJpeg 1.2 series with [[TurboJPEG/Bindings/1.2.1|these steps]].
+
+*'''master''' imageio-ext ('''2.1.x''') branch is based on Java bindings available from [https://mvnrepository.com/artifact/ome/turbojpeg OpenMicroscopy repository]
 
 === Installation ===
 Required .so libraries are available at: http://sourceforge.net/projects/libjpeg-turbo/files/ <br/>
+For imageio-ext version >= 2.1.x, turbojpeg .so/.dll libraries are contained in the OpenMicroscopy jar bundle (on META-INF/lib/).
 Download the version you need and make sure they are referred by the '''LD_LIBRARY_PATH''' environment variable.
+
 
 == TurboJpegImageWriter ==
 Let us put together some information about how the TurboJpegImageWriter works.
